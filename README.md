@@ -1,1 +1,1 @@
-# streator-state-projections
+# Streator Bulldogs – State Projections
